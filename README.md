@@ -1,16 +1,16 @@
-## Hi there 👋
+# Hi, I'm Mariem 👋
 
-<!--
-**mariemsellamii/mariemsellamii** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+3rd-year Computer Science student at ISI El Manar, Tunis.
+Looking for a PFE internship in data science / software development.
 
-Here are some ideas to get you started:
+## What I work with
+Python · pandas · scikit-learn · statsmodels · SQL · Java · Git
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+## Projects
+- [Breast Cancer Classification](https://github.com/YOUR-USERNAME/breast-cancer-classification): logistic regression and evaluation metrics
+- [Salary Analysis](https://github.com/YOUR-USERNAME/salary-analysis-regression): regression diagnostics, inference vs prediction
+- [Library Management](https://github.com/YOUR-USERNAME/python-oop-library-management): Python OOP
+
+## Contact
+📧 mariem.sellami2@etudiant-isi.utm.tn
+🔗 [[LinkedIn](your-linkedin-link)](https://www.linkedin.com/in/meriem-sellami-869794329/)
